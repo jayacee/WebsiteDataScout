@@ -111,7 +111,7 @@ Scripts injected into pages are built as separate single-file bundles by `script
 
 ## Contributing
 
-Please create a new branch for contributions, since this repository is not actively being maintained.
+Please create a new fork for contributions, since this repository is not actively being maintained.
 
 ## License
 
