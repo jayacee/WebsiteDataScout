@@ -2,6 +2,8 @@
 
 A Chrome extension for collecting structured data from websites — by finding the APIs a site already uses, or by pointing and clicking on the page — and exporting it as clean JSON, CSV, NDJSON or Excel.
 
+**Only run on authorized websites**
+
 Everything runs locally in your browser. No account, no server, no telemetry.
 
 - **API scraping** — record the requests a site makes while you browse, pick the one carrying your data, and replay it across pages (page numbers, offsets, cursors, or your own list of IDs).
