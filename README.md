@@ -16,7 +16,7 @@ Everything runs locally in your browser. No account, no server, no telemetry.
 ### From source
 
 ```bash
-git clone <this repository>
+git clone https://github.com/jayacee/WebsiteDataScout/
 cd website-data-scout
 npm ci
 npm run build
@@ -111,7 +111,7 @@ Scripts injected into pages are built as separate single-file bundles by `script
 
 ## Contributing
 
-Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Please report security problems privately as described in [SECURITY.md](SECURITY.md).
+Please create a new branch for contributions, since this repository is not actively being maintained.
 
 ## License
 
