@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve Website Data Scout.
+Thanks for helping improve Website Data Scout. These are just general guidelines for future forks/copies since this project is not actively being maintained.
 
 ## Getting started
 
